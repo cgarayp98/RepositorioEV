@@ -45,8 +45,8 @@ con la intención de responder las hipótesis planteadas:
  # Hito 2: Limpieza y análisis
 
 - Eliminación de duplicados.
-- 999 es un valor que indica que no se registró el tiempo de espera, por lo que se elimina del análisis.
-- De esta manera queda un número real de 7.821 personas que fueron atendidas y que tienen un tiempo de espera registrado.
+- Las esperas de 999 parecen un código de error, así que se dejaron como dato faltante.
+- De esta manera queda un número real de 7.821 de atenciones y que tienen un tiempo de espera registrado.
 - Brechas entre medianas: previsión 2 min, especialidad 11 min y tipo de atención 17 min.
 - Al mirar solo los controles, las especialidades quedan entre 50 y 53 min.
 
@@ -62,7 +62,7 @@ La mayor diferencia está entre Control (52 min) y Urgencia (35 min).
 **Limitaciones:**
  
 - Datos sintéticos, solo 93 pacientes con atenciones de un universo de 3.200, en donde 999
-interpretado como error.
+interpretado como error y usó 10 minutos como criterio para considerar relevante una brecha.
 
 ## Cómo levantar la app
 1. pip install -r requirements.txt
